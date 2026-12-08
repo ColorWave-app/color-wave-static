@@ -21,7 +21,7 @@ description: Color Wave, a relaxing puzzle game to train your brain by matching 
   </p>
 
   <div class="store-buttons">
-    <a class="store-button" href="#" aria-label="Download Color Wave on the App Store">
+    <a class="store-button" href="https://apps.apple.com/fr/app/colorwave-propagation/id6780897347" aria-label="Download Color Wave on the App Store">
       <svg viewBox="0 0 384 512" width="22" height="22" aria-hidden="true" focusable="false">
         <path
           fill="currentColor"
@@ -33,7 +33,7 @@ description: Color Wave, a relaxing puzzle game to train your brain by matching 
         <strong>App Store</strong>
       </span>
     </a>
-    <a class="store-button" href="#" aria-label="Get Color Wave on Google Play">
+    <a class="store-button" href="https://play.google.com/store/apps/details?id=com.colorwavepropagation.app&hl=fr" aria-label="Get Color Wave on Google Play">
       <svg viewBox="0 0 512 512" width="22" height="22" aria-hidden="true" focusable="false">
         <path
           fill="currentColor"
